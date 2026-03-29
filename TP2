@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Emploi Du Temp</title>
+</head>
+<body>
+    <p align="center"> 
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL4-k1y2xVVzaoRAMaXSFpl6LiU4Yh7OFr3g&s">
+    </p>
+  <div> 
+ <p text-align="right"style="width: 600px;margin-left: auto;"><u>Annee Uniersitaire 2025-2026 </u></p>
+ <img src="image.jpeg"style="width: 200px;position:absolute;top:150px;left:490px;;" ><h3 align="center">Emploi Du Temps Proisoire - IAIL-S2</h3>
+  </div>
+<table border="20"align="center" style="width: 70%;"cellspacing="1" cellpadding="10"> 
+    <tr> 
+        <th style="background-color:rgb(230, 228, 228);"></th>
+        <th style="background-color:rgb(230, 228, 228);">9h30 A 10h30 </th>
+        <th style="background-color:rgb(230, 228, 228);">9h30 A 12h </th>
+        <th style="background-color:rgb(230, 228, 228);">12h15 A 13h45 </th>
+        <th style="background-color:rgb(230, 228, 228);">13h45 A 15h15 </th>
+        <th style="background-color:rgb(230, 228, 228);">15h30 A 17h </th>
+        <th style="background-color:rgb(230, 228, 228);">17h A 18h30 </th>
+    </tr>
+    <tr> 
+        <td style="background-color:rgb(230, 228, 228);">Lundi</td>
+        <td>Programmation Python 2<br><a href="message_prof.html">Prof M.Laraqui<br>cours-Amphi A</td></a>
+        <td>Algorithmes Et<br>Programmation C 2<br><a href="message_prof.html">cours-Prof H.Oudani<br>cours-Amphi A</td></a>
+        <td></td>
+        <td>Algorithmes Et<br>Programmation C 2<p style="color: red;">Td/tp Grp1-Salle P2<br><a href="message_prof.html">cours-Amphi A</td></a></p>
+         <td>Programmation Python 2<p style="color: red;">Td/Tp Grp3-Salle P2<br><a href="message_prof.html">prof A.Elourdi</p></td></a>
+        <td>Programmation Python 2<p style="color: red;">Td/Tp Grp2-Salle P2<br><a href="message_prof.html">prof A.Elourdi</p></td></a>
+    </tr>
+    <tr> 
+        <td style="background-color:rgb(230, 228, 228);">Mardi</td>
+        <td>Programmation Python 2<p style="color: red;">Td/Tp Grp2-Salle P2<br><a href="message_prof.html">prof A.Elourdi</p></td></a>
+        <td></td>
+        <td>Digital Sills &<br>Intelligence Artificielle<br>Cours-Amphi A<br><a href="message_prof.html">Prof A.Eloudi</td></a>
+        <td>Digital Sills &<br>Intelligence Artificielle<br>cours-Amphi A<br><a href="message_prof.html">Prof A.Eloudi</td></a>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr> 
+        <td style="background-color:rgb(230, 228, 228);">Mercredi</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>Algorithmes Et<br>Programmation C 2<p style="color: red;">Td/tp Grp1-Salle P2 cours-Amphi A<br><a href="message_prof.html">prof.H Oudani</td></a></p>
+        <td>Algebre 2<br>TD-Amphi A<br><a href="message_prof.html">Prof I.Bouaaayamo</td></a>
+        <td>Analse 2<br>td-Amphi A<br><a href="message_prof.html">Prof A.Hadri</td></a>
+    </tr>
+    <tr> 
+    <td style="background-color:rgb(230, 228, 228);">Jeudi</td>
+    <td>Tretement Du Signal<br>cours-Amphi A<br><a href="message_prof.html">prof H.Azzahhafi</td>
+    <td>Tretement Du Signal<br>cours-Amphi A<br><a href="message_prof.html">prof H.Azzahhafi</td></a>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    </tr>
+    <tr> 
+        <td style="background-color:rgb(230, 228, 228);">vendredi</td>
+        <td>Algebre 2<br>TD-Amphi A<br><a href="message_prof.html">Prof I.Bouaaayamo</td></a>
+        <td>Analse 2<br>td-Amphi A<br><a href="message_prof.html">Prof A.Hadri</td></a>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr> 
+        <td style="background-color:rgb(230, 228, 228);">Samedi</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td>Programmation Web 1<P style="color: red;">td/tp G2-Salle P2<br><a href="message_prof.html">Prof A.Hakem</P></td></a>
+        <td>Programmation Web 1 cours-Salle p1<br><a href="message_prof.html">Prof K.Omari</td></a>
+        <td>Programmation Web 1<P style="color: red;">td/tp Grp1-Salle P2<br><a href="message_prof.html"> prof A.Hakem</a></td></P>
+    </tr>
+</table>
+</body> 
+</html> 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacter le professeur</title>
+</head> 
+<body>
+    <h2> Envoyer un message au professeur</h2> 
+    <form> 
+        <label>Nom:</label><br> 
+        <input type="text" name="nom"><br><br>
+        <label>Email:</label><br> 
+        <input type="email"name="email"><br><br> 
+        <label>Message:</label><br><br> 
+        <textarea name="message" rows="5"clos="30"></textarea><br><br> 
+        <input type="submit"value="Envoyer">
+    </form>
+</body>
+</html>
